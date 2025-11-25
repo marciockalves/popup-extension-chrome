@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Popup de Boas-Vindas ao Mudar de Aba",
+  "version": "1.0",
+  "description": "Exibe um popup de boas-vindas ao mudar de aba.",
+  "permissions": ["tabs", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Boas-Vindas",
+    "default_popup": "popup.html"  
+  }
+}
